@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "strempfel, teja": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.30455372.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000862",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000862",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG and fNIRS during an emotion experiment (Strempfel 2025)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "287 KB (2 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset provides simultaneous fNIRS and EEG data from an emotion experiment, released by Strempfel (2025) on figshare along with preprocessing code written in MATLAB with EEGLAB. This BIDS-NIRS copy contains one converted raw continuous-wave fNIRS recording from an Artinis device (16 channels, 758 and 844 nm, 50 Hz) stored as SNIRF. The EEG files, event files and preprocessing scripts are not converted and remain available from the source repository.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers, 8 transmitters, wavelengths 758 and 844 nm, 50 Hz sampling). Raw light-intensity tables were converted to SNIRF 1.1 as continuous-wave amplitude channels without filtering, resampling or rescaling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "425d9155c0a843be722a63dbb8ef19c6e657895f55ed9b783a53de3b65e5cbae"
+}
