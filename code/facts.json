@@ -1,0 +1,59 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        758.0,
+        844.0
+      ],
+      "confidence": "stated",
+      "source": "932_3.oxy4 header <Laser><Wavelength> (read by scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
+      "quote": "Laser Wavelength values in header: [758.0, 844.0] (16 lasers, alternating 844/758)",
+      "note": "Release script Preprocessing_fNIRS_data_Emotion_experiment.m lines 117-132 names the channels 'Rx1-Tx1 [844nm]' ... 'Rx2-Tx8 [758nm]' (same values)"
+    },
+    "sampling_frequency": {
+      "value": 50.0,
+      "confidence": "stated",
+      "source": "932_3.oxy4 header <SampleRate>",
+      "quote": "SampleRate 50",
+      "note": "nbSamples 1559 / 50 Hz = 31.18 s = census duration"
+    },
+    "device": {
+      "value": "Artinis (OxySoft device type 3, serial 18033; model not named in the release)",
+      "confidence": "stated",
+      "source": "932_3.oxy4 header <Device>",
+      "quote": "Device ID=\"18033\" type=\"3\"; Application Oxysoft version 3.2.72",
+      "note": "model (e.g. OctaMon/Brite) not stated; 2 receivers x 8 transmitters (16 lasers) per header nRx/nTx"
+    },
+    "channel_kinds": {
+      "value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per (transmitter optode, receiver, nominal wavelength); values = detector ADC counts",
+      "confidence": "stated",
+      "source": "scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
+      "quote": "oxy4 record = uint32 sample counter + [rx][laser] uint16 + nADC float32",
+      "note": "{16: 1} channels written (unused rx/laser pairs hold fill 19265 or one constant value and are dropped; 16 = 2 rx x 8 lasers, matching the release script channel list); 1 ADC channel not converted"
+    },
+    "layout": {
+      "value": "per sample: uint32 counter, then receiver-major [rx][laser] uint16 counts, then nADC float32",
+      "confidence": "stated",
+      "source": "a release file (.md)",
+      "quote": "932_3.oxy4: 112248 B = 1559 x 72 (4 + 2x16x2 + 4)"
+    },
+    "path_length": {
+      "value": {
+        "sd_distance_mm": null,
+        "dpf": 6.0
+      },
+      "confidence": "stated",
+      "source": "932_3.oxy4 header <DPF>",
+      "quote": "DPF 6, 6",
+      "note": "source-detector distance not in the file (optode template 105 is not embedded)"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}
