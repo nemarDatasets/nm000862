@@ -1,3 +1,5 @@
+1.0.2
+  - Added EEG: the EEGLAB recording of the fNIRS participant (sub-932, whole experiment) under sub-932/eeg/ as BrainVision, events from the EEGLAB events; the 50 EEG-only participants of the release are not added; code/modalities/ (converter and report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (105 files, 9,267,687,807 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot a592a70c51, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

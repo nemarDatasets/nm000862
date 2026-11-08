@@ -20,7 +20,7 @@ The code and data from fNIRS and EEG. Preprocessing was conducted in MATLAB, usi
 - Recordings converted: 1 of 1 selected (table files in the release); subjects: 1; total duration: 0.009 h.
 - fNIRS recording files found by the census, by format: {'table': 1}. Only the table files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'set': 51, 'mat': 51, 'm': 2, 'sfp': 1}. They stay available from the source repository.
-- Not converted: EEG (.set), FieldTrip event .mat files, MATLAB preprocessing scripts.
+- Not converted: the EEG (.set) of the 50 participants without fNIRS, FieldTrip event .mat files, MATLAB preprocessing scripts. The EEG of the fNIRS participant is included (section 'EEG (added to this copy)').
 - Tasks (BIDS task labels): unknown.
 - Device (census): Artinis.
 - Signal type (census): raw (Artinis OxySoft .oxy).
@@ -74,6 +74,15 @@ Acquisition facts that the recording files do not state, with where each value c
 - only 1 of the release subjects has fNIRS raw data (.oxy4).
 - no optode positions (template 105 not embedded).
 - one dropped sample in the file counter (OxySoft gap; time = index / SampleRate).
+
+## EEG (added to this copy)
+
+- The release holds EEGLAB EEG for 51 participants but fNIRS for one participant only (sub-932 in this copy). The EEG of that participant (Subject_932_eeg.set) was added as sub-932/eeg/sub-932_task-unknown_eeg.vhdr; it covers the whole experiment (0.719 h, 500.0 Hz) and has the task label of the fNIRS file ('unknown') but no run label, because nothing in the release ties it to the fNIRS file's run 3. The fNIRS file has no events, so no sync could be checked.
+- Not added: the EEG of the 50 other participants (no fNIRS recording exists for them) and the FieldTrip event files; they stay in the source release.
+- The .set file is MATLAB 7.3 and was written as BrainVision (32-bit float, microvolts): {'eeg': 32} channels, names as in the release; the read-back equals the source data within float32 precision. The EEGLAB channel locations (template positions) and the release's Chanlocs_EEG_fNIRS_cap_setup.sfp are not added.
+- Units: microvolts as stated in the EEGLAB file (EEGLAB stores microvolts) (MNE reads volts). Median absolute EEG value per recording 15.076-15.076 microvolts; median absolute deviation from the channel median 15.046-15.046 microvolts; median sample-to-sample change 2.224-2.224 microvolts (first 60 s).
+- Events: the 300 EEGLAB events of the file (trial_type as in the release: Strah, Nevtralno, Gnus, Veselje; Slovenian for fear, neutral, disgust, joy).
+- PowerLineFrequency: n/a (from the EEG spectrum); EEGReference: not stated in the release (n/a).
 
 ## Source data, code and quality checks (version 1.0.1)
 

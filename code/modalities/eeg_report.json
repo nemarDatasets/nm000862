@@ -1,0 +1,290 @@
+{
+ "modality": "EEG",
+ "date_policy": "unknown",
+ "line_noise_decision": {
+  "value": null
+ },
+ "skipped": [
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_002_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_004_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_007_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_013_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_018_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_031_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_052_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_099_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_101_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_105_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_1109_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_111_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_131_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_137_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_173_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_194_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_2307_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_232_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_248_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_291_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_298_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_300_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_313_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_333_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_392_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_412_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_422_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_444_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_449_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_486_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_497_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_538_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_550_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_613_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_678_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_707_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_711_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_723_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_7253_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_725_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_733_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_745_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_755_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_7598_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_776_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_801_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_843_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_852_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_871_eeg.set"
+  },
+  {
+   "reason": "EEG-only participant: no fNIRS recording in the release or the deposit (coordinator 8 Nov: extra subjects are not a missing modality)",
+   "source": "Subject_993_eeg.set"
+  }
+ ],
+ "summary": {
+  "n": 1,
+  "subjects": 1,
+  "sync": {
+   "none": 1
+  },
+  "types": {
+   "eeg": 32
+  },
+  "hours": 0.719,
+  "eeg_median_abs_uV_range": [
+   15.076,
+   15.076
+  ],
+  "eeg_median_abs_dev_uV_range": [
+   15.046,
+   15.046
+  ],
+  "eeg_median_abs_diff_uV_range": [
+   2.224,
+   2.224
+  ],
+  "copies_equal": 0,
+  "sfreqs": [
+   500.0
+  ]
+ },
+ "items": [
+  {
+   "sub": "932",
+   "ses": null,
+   "task": "unknown",
+   "run": null,
+   "n_events": 300,
+   "duration_s": 2587.112,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 15.076,
+     "p5_uV": -770.014,
+     "p95_uV": 882.566,
+     "median_abs_dev_uV": 15.046,
+     "median_abs_diff_uV": 2.224
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 0.07,
+     "ratio_60": 1.1
+    }
+   },
+   "sync": {
+    "n_a": 300,
+    "n_b": 0,
+    "tol_s": 0.1,
+    "matched": 0,
+    "verdict": "none",
+    "reason": "the fNIRS run has no events.tsv"
+   },
+   "files": [
+    "sub-932_task-unknown_channels.tsv",
+    "sub-932_task-unknown_eeg.eeg",
+    "sub-932_task-unknown_eeg.json",
+    "sub-932_task-unknown_eeg.vhdr",
+    "sub-932_task-unknown_eeg.vmrk",
+    "sub-932_task-unknown_events.json",
+    "sub-932_task-unknown_events.tsv"
+   ],
+   "source": "Subject_932_eeg.set",
+   "sampling_frequency": 500.0,
+   "n_samples": 1293556,
+   "channel_types": {
+    "eeg": 32
+   },
+   "copy_data_bytes_equal": null
+  }
+ ],
+ "event_labels": {
+  "Strah": "fear",
+  "Nevtralno": "neutral",
+  "Gnus": "disgust",
+  "Veselje": "joy"
+ }
+}
