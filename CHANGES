@@ -1,3 +1,7 @@
+1.0.5
+  - Name changed to "fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025)" (was "EEG and fNIRS during an emotion experiment (Strempfel 2025)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.4
   - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
 

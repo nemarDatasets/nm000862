@@ -1,5 +1,5 @@
 {
-  "Name": "EEG and fNIRS during an emotion experiment (Strempfel 2025)",
+  "Name": "fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -14,7 +14,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "a592a70c51",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000862/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     },
     {
