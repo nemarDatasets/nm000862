@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG and fNIRS during an emotion experiment (Strempfel 2025)",
-  "description": "Simultaneous fNIRS and EEG recordings from an emotion experiment in which participants viewed stimuli in four categories: fear, neutral, disgust and joy. This private NEMAR copy is converted to BIDS and contains one participant with an Artinis OxySoft CW-fNIRS recording (16 channels, 50 Hz, 758 and 844 nm) plus the matching 32-channel EEG recording (500 Hz, 300 events). The original release, which includes preprocessing code for MATLAB with EEGLAB, covers EEG for 51 participants.",
-  "methods_description": "fNIRS was acquired with an Artinis OxySoft system (2 receivers x 8 transmitters, 50 Hz, wavelengths 758 and 844 nm) and converted to SNIRF as raw CW amplitude. EEG was recorded with 32 channels at 500 Hz, and the EEGLAB data were converted to BrainVision format. EEG events encode trial types in Slovenian (Strah, Nevtralno, Gnus, Veselje).",
+  "title": "fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025)",
+  "description": "Simultaneous fNIRS and EEG recordings from a single participant during an emotion experiment, converted to BIDS (SNIRF for fNIRS, BrainVision for EEG). The fNIRS data are continuous-wave raw light intensity recorded with an Artinis device at 50 Hz and two wavelengths (758 and 844 nm). The EEG covers the whole experiment at 500 Hz with 300 events of fear, neutral, disgust and joy trials. The data derive from a public figshare release of preprocessing code and data.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers x 8 lasers, 16 channels, 758/844 nm, 50 Hz sampling). EEG was recorded with 32 channels at 500 Hz. Trials were emotion categories labeled in Slovenian (fear, neutral, disgust, joy). Source data were converted to SNIRF and BrainVision formats without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,26 +11,22 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "fNIRS"
     },
     {
-      "term": "fNIRS"
+      "term": "EEG"
     },
     {
       "term": "emotion"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "multimodal neuroimaging"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "continuous-wave NIRS"
     },
     {
-      "term": "multimodal"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -77,5 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "0170b5f9c24675a1ebd4db76ae943893c8a7a2fc3c7d04570ff325909539212a"
+  "source_hash": "1c2de0e8dc86a681ef9bc528104b5fcad6044d874d4c429e7c4ba66874958a79"
 }
