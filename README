@@ -36,7 +36,6 @@ The code and data from fNIRS and EEG. Preprocessing was conducted in MATLAB, usi
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 1 of 1 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: 1 gap(s) in the file sample counter (OxySoft dropped samples); the time vector is sample index / SampleRate as OxySoft displays it; 1 receiver/laser pair(s) hold one constant value over all 1559 samples (not measured; OxySoft wrote no fill value) and are not written; Artinis oxy4 (Oxysoft version 3.2.72); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [758.0, 844.0] nm).
 
 ## Data provenance
