@@ -31,5 +31,6 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.2"
+  "DatasetVersion": "1.0.2",
+  "Version": "1.0.8"
 }
