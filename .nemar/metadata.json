@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025)",
-  "description": "This dataset contains simultaneous fNIRS and EEG recordings from a single participant during an emotion experiment, converted to BIDS (SNIRF for fNIRS, BrainVision for EEG). The fNIRS data are raw continuous-wave light intensity recorded with an Artinis OxySoft system at 758 and 844 nm and 50 Hz. The EEG covers the whole experiment at 500 Hz, with 300 events of emotional stimulus categories (fear, neutral, disgust, joy). It is a NEMAR copy of a public figshare release of data used for preprocessing in MATLAB with EEGLAB.",
-  "methods_description": "fNIRS was recorded with an Artinis device (OxySoft 3.2.72) using 2 receivers and 8 transmitters at 758 and 844 nm, sampled at 50 Hz, with raw CW light intensity stored as SNIRF. EEG was recorded at 500 Hz with 32 channels and converted from EEGLAB .set to BrainVision format. Events mark emotion trial types (fear, neutral, disgust, joy).",
+  "description": "This dataset contains simultaneous fNIRS and EEG recordings from one participant during an emotion experiment, converted to BIDS (SNIRF for fNIRS, BrainVision for EEG). The fNIRS data are raw continuous-wave light intensity at 758 and 844 nm, recorded at 50 Hz with an Artinis system. The EEG recording was sampled at 500 Hz and includes 300 trial events across four emotion categories: fear, neutral, disgust and joy. It is a NEMAR copy of a public figshare release of preprocessing code and data.",
+  "methods_description": "fNIRS was recorded with an Artinis device (OxySoft 3.2.72) at 50 Hz using 2 receivers and 8 transmitters at wavelengths of 758 and 844 nm. EEG was recorded at 500 Hz over the whole experiment. Emotion trials were labeled fear, neutral, disgust and joy. The original preprocessing was done in MATLAB with EEGLAB.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "SNIRF"
     },
     {
-      "term": "BIDS"
+      "term": "continuous-wave NIRS"
     }
   ],
   "related_identifiers": [
@@ -73,5 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "518262db33fe769637942fe963f8ccdffc1b6a24f2a31a7cdbee3a2cfbad556b"
+  "source_hash": "9e977b15eb57db7bda3bdfab38a3a2188203061de7f8da6b1277b5bfc3feb324"
 }
