@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025)",
+  "Name": "Emotion Experiment_fNIRS and EEG data Preprocessing",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
