@@ -32,5 +32,8 @@
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "DatasetVersion": "1.0.2",
-  "Version": "1.0.9"
+  "Version": "1.0.9",
+  "EthicsApprovals": [
+    "Komisija za etiko Pedagoške fakultete Univerze v Ljubljani (KEPeF) (12.4.2023)"
+  ]
 }
