@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025)",
-  "description": "This dataset contains simultaneous fNIRS and EEG recordings from one participant during an emotion experiment, converted to BIDS (SNIRF for fNIRS, BrainVision for EEG). The fNIRS data are raw continuous-wave light intensity at 758 and 844 nm, recorded at 50 Hz with an Artinis system. The EEG recording was sampled at 500 Hz and includes 300 trial events across four emotion categories: fear, neutral, disgust and joy. It is a NEMAR copy of a public figshare release of preprocessing code and data.",
-  "methods_description": "fNIRS was recorded with an Artinis device (OxySoft 3.2.72) at 50 Hz using 2 receivers and 8 transmitters at wavelengths of 758 and 844 nm. EEG was recorded at 500 Hz over the whole experiment. Emotion trials were labeled fear, neutral, disgust and joy. The original preprocessing was done in MATLAB with EEGLAB.",
+  "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
+  "description": "This dataset is a NEMAR BIDS conversion of a public figshare release containing fNIRS and EEG data from an emotion experiment. Only one participant has fNIRS recordings (Artinis OxySoft, 16 raw CW amplitude channels at 50 Hz), and the EEG of that participant (500 Hz, 300 events across fear, neutral, disgust and joy trials) is included alongside it. The original release also contains EEGLAB EEG for 51 participants and MATLAB preprocessing scripts using EEGLAB.",
+  "methods_description": "fNIRS was recorded with an Artinis device (OxySoft 3.2.72) at 50 Hz with wavelengths of 758 and 844 nm, using 2 receivers and 8 transmitters. Simultaneous EEG was recorded at 500 Hz with an EEGLAB-compatible cap setup. Emotional stimulus conditions were fear, neutral, disgust and joy. Files were converted to SNIRF 1.1 and BrainVision formats without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,13 +20,13 @@
       "term": "emotion"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "SNIRF"
-    },
-    {
-      "term": "continuous-wave NIRS"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -71,7 +71,8 @@
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "9e977b15eb57db7bda3bdfab38a3a2188203061de7f8da6b1277b5bfc3feb324"
+  "source_hash": "5415c0437189a637c4e6c68e23e86778197bb0e7ca0489a448263ddd87559b96"
 }
