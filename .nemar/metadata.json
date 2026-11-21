@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "This dataset is a NEMAR BIDS conversion of a public figshare release containing fNIRS and EEG data from an emotion experiment. Only one participant has fNIRS recordings (Artinis OxySoft, 16 raw CW amplitude channels at 50 Hz), and the EEG of that participant (500 Hz, 300 events across fear, neutral, disgust and joy trials) is included alongside it. The original release also contains EEGLAB EEG for 51 participants and MATLAB preprocessing scripts using EEGLAB.",
-  "methods_description": "fNIRS was recorded with an Artinis device (OxySoft 3.2.72) at 50 Hz with wavelengths of 758 and 844 nm, using 2 receivers and 8 transmitters. Simultaneous EEG was recorded at 500 Hz with an EEGLAB-compatible cap setup. Emotional stimulus conditions were fear, neutral, disgust and joy. Files were converted to SNIRF 1.1 and BrainVision formats without filtering or resampling.",
+  "description": "This dataset contains fNIRS and EEG recordings from an emotion-elicitation experiment in which trials covered fear, neutral, disgust and joy conditions. This BIDS copy converts a single participant's raw Artinis OxySoft fNIRS recording (16 CW amplitude channels, 50 Hz) to SNIRF and adds that participant's 500 Hz EEG with 300 annotated events. The original release includes EEG for 51 participants together with MATLAB preprocessing scripts using EEGLAB.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers, 8 transmitters, wavelengths 758 and 844 nm, 50 Hz sampling). EEG was recorded at 500 Hz and stored in EEGLAB format. Trials were labelled with the Slovenian emotion categories Strah, Nevtralno, Gnus and Veselje. The fNIRS and EEG recordings were converted to SNIRF and BrainVision formats without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,16 +17,19 @@
       "term": "EEG"
     },
     {
-      "term": "emotion"
+      "term": "Emotion-Focused Therapy",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071441"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "emotion elicitation"
     },
     {
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -74,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5415c0437189a637c4e6c68e23e86778197bb0e7ca0489a448263ddd87559b96"
+  "source_hash": "d47ce4631d00f50cd885f2470cfd9ba7bccef1cff04011dc2652299733834661"
 }
