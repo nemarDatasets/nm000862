@@ -1,3 +1,8 @@
+1.0.10 2026-11-28
+  - DatasetType set to derivative: the files hold processed data as released by the authors, not raw light intensity.
+  - RecordingType set to epoched in 1 sidecars: each file is a short averaged response, not a continuous recording.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.9
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 

@@ -1,7 +1,7 @@
 {
   "Name": "Emotion Experiment_fNIRS and EEG data Preprocessing",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "strempfel, teja"
@@ -11,6 +11,10 @@
     "https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Original authors' processing",
+      "Description": "The upstream release provides processed fNIRS data (averaged responses), not raw light intensity. See the README for what the source states about how the values were derived."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "a592a70c51",
@@ -32,7 +36,7 @@
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "DatasetVersion": "1.0.2",
-  "Version": "1.0.9",
+  "Version": "1.0.10",
   "EthicsApprovals": [
     "Komisija za etiko Pedagoške fakultete Univerze v Ljubljani (KEPeF) (12.4.2023)"
   ]

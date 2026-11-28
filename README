@@ -35,7 +35,6 @@ The code and data from fNIRS and EEG. Preprocessing was conducted in MATLAB, usi
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 1 of 1 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: 1 gap(s) in the file sample counter (OxySoft dropped samples); the time vector is sample index / SampleRate as OxySoft displays it; 1 receiver/laser pair(s) hold one constant value over all 1559 samples (not measured; OxySoft wrote no fill value) and are not written; Artinis oxy4 (Oxysoft version 3.2.72); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [758.0, 844.0] nm).
 
 ## Data provenance
@@ -99,3 +98,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - Agrees (0): none of the checked facts.
 - Filled in from the repository record (0): no BIDS metadata field.
 - Disagrees (0): nothing.
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 1 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Data type
+- DatasetType set to derivative: the files hold processed data as released by the authors, not raw light intensity.
+- RecordingType set to epoched in 1 sidecars: each file is a short averaged response, not a continuous recording.
