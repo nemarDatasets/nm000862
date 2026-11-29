@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "This dataset is a BIDS conversion of a public figshare release of simultaneous fNIRS and EEG data from an emotion-elicitation experiment. The experimental stimuli were labelled fear, neutral, disgust and joy. This copy contains one participant's continuous-wave fNIRS recording (Artinis OxySoft, 758/844 nm, 50 Hz, SNIRF) and that participant's EEG (BrainVision, 500 Hz) with 300 events. The EEG of the other 50 participants and the preprocessing scripts remain in the source release.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers, 8 lasers, wavelengths 758 and 844 nm, 50 Hz sampling). EEG was recorded at 500 Hz and stored as EEGLAB files. Preprocessing in the original release used MATLAB with EEGLAB. Event labels are Slovenian terms for fear, neutral, disgust and joy.",
+  "description": "This dataset contains fNIRS and EEG recordings from an emotion experiment in which participants viewed stimuli in four categories (fear, neutral, disgust, joy). This BIDS copy includes one participant's raw continuous-wave fNIRS recording (Artinis OxySoft, 16 channels at 758 and 844 nm, 50 Hz) and the same participant's EEG (500 Hz, 300 events). The remaining EEG recordings and the preprocessing scripts stay in the original figshare release.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers x 8 transmitters, wavelengths 758 and 844 nm, 50 Hz sampling) and converted to SNIRF. EEG was recorded at 500 Hz and stored as BrainVision. Preprocessing in the original release was done in MATLAB with EEGLAB.",
   "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
+  "dataset_type": "raw",
   "authors": {
     "strempfel, teja": {}
   },
@@ -20,13 +20,15 @@
       "term": "emotion"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "Near-Infrared Spectroscopy"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "emotional stimuli"
+      "term": "multimodal"
     }
   ],
   "related_identifiers": [
@@ -53,7 +55,7 @@
     "nirs"
   ],
   "sizes": [
-    "8.79 GB (108 files)"
+    "8.79 GB (109 files)"
   ],
   "formats": [
     ".eeg",
@@ -74,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "228712f79f26d5a36a5716e344d39b22603918e7dc2225525c1d94994a8db339"
+  "source_hash": "595d3805e07538c9fb1a42c430379790822f654b2dee3ed004983df9dfb4a823"
 }
