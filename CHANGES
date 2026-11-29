@@ -1,3 +1,6 @@
+1.0.11 2026-11-29
+  - DatasetType back to raw and RecordingType back to continuous: version 1.0.10 typed the file as a short averaged response, but the source file 932_3.oxy4 is one raw OxySoft recording (1559 samples at 50 Hz, raw light intensity per receiver/laser pair), 31 s long and not averaged. DatasetVersion set to the same version (was 1.0.2). No data file changed.
+
 1.0.10 2026-11-28
   - DatasetType set to derivative: the files hold processed data as released by the authors, not raw light intensity.
   - RecordingType set to epoched in 1 sidecars: each file is a short averaged response, not a continuous recording.

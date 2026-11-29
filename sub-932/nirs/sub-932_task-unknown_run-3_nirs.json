@@ -5,7 +5,7 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 2,
   "RecordingDuration": 31.18,
-  "RecordingType": "epoched",
+  "RecordingType": "continuous",
   "Manufacturer": "Artinis Medical Systems",
   "FactsProvenance": {
     "wavelengths": {
