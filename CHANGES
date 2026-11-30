@@ -1,3 +1,9 @@
+1.0.12 2026-11-30
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-11-29
   - DatasetType back to raw and RecordingType back to continuous: version 1.0.10 typed the file as a short averaged response, but the source file 932_3.oxy4 is one raw OxySoft recording (1559 samples at 50 Hz, raw light intensity per receiver/laser pair), 31 s long and not averaged. DatasetVersion set to the same version (was 1.0.2). No data file changed.
 
