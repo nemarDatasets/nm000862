@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "This dataset contains fNIRS and EEG recordings from an emotion experiment in which participants viewed stimuli in four categories (fear, neutral, disgust, joy). This BIDS copy includes one participant's raw continuous-wave fNIRS recording (Artinis OxySoft, 16 channels at 758 and 844 nm, 50 Hz) and the same participant's EEG (500 Hz, 300 events). The remaining EEG recordings and the preprocessing scripts stay in the original figshare release.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers x 8 transmitters, wavelengths 758 and 844 nm, 50 Hz sampling) and converted to SNIRF. EEG was recorded at 500 Hz and stored as BrainVision. Preprocessing in the original release was done in MATLAB with EEGLAB.",
+  "description": "This dataset contains fNIRS and EEG recordings from an emotion experiment in which participants viewed stimuli of four emotion categories (fear, neutral, disgust, joy). This NEMAR copy converts the single available continuous-wave fNIRS recording (Artinis OxySoft, 16 channels at 758 and 844 nm, 50 Hz) to BIDS-NIRS (SNIRF). It also adds the matching EEG recording (500 Hz, 300 events) of the same participant. The release originates from a figshare deposit and includes preprocessing scripts for MATLAB with EEGLAB.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers x 8 transmitters, wavelengths 758 and 844 nm, 50 Hz sampling). Raw light intensity was converted unchanged to SNIRF CW amplitude channels. EEG was recorded at 500 Hz, stored in EEGLAB format, and rewritten as BrainVision. Events are labeled by emotion category.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,15 +20,13 @@
       "term": "emotion"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "emotion elicitation"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "multimodal neuroimaging"
     },
     {
-      "term": "multimodal"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -76,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "595d3805e07538c9fb1a42c430379790822f654b2dee3ed004983df9dfb4a823"
+  "source_hash": "813c6730f74516c3f8d13c45786e224ab0cb2c2ecd04bdf61611c7754b368d81"
 }
