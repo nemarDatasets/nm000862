@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "This dataset is a BIDS-NIRS conversion of a public figshare release of fNIRS and EEG data from an emotion experiment. It contains one continuous-wave fNIRS recording (Artinis OxySoft, 50 Hz, 758 and 844 nm) and the matching EEG recording (500 Hz) for one participant. The release's MATLAB preprocessing used EEGLAB. Conversion to SNIRF and BrainVision left the signals unchanged.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers x 8 transmitters, 50 Hz, wavelengths 758 and 844 nm) and converted to SNIRF 1.1 as raw CW amplitude channels. EEG was recorded at 500 Hz and written as BrainVision. No filtering, resampling or rescaling was applied during conversion.",
+  "description": "This dataset is a BIDS-NIRS conversion of a public figshare release containing fNIRS and EEG data from an emotion experiment. The converted copy includes one participant's continuous-wave fNIRS recording (Artinis OxySoft, 50 Hz, 758/844 nm, 16 channels) and the same participant's 32-channel EEG recording. Preprocessing in the original release was done in MATLAB with EEGLAB.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system at 50 Hz using 758 and 844 nm wavelengths (2 receivers x 8 transmitters). The raw light-intensity tables were converted to SNIRF 1.1 without filtering or resampling. The participant's EEG (32 channels, 500 Hz) was converted from EEGLAB .set to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,17 +20,13 @@
       "term": "emotion"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "multimodal neuroimaging"
     },
     {
       "term": "SNIRF"
+    },
+    {
+      "term": "continuous-wave NIRS"
     }
   ],
   "related_identifiers": [
@@ -62,13 +58,8 @@
   "formats": [
     ".eeg",
     ".json",
-    ".m",
-    ".mat",
     ".md",
-    ".oxy4",
     ".py",
-    ".set",
-    ".sfp",
     ".sh",
     ".snirf",
     ".tsv",
@@ -77,5 +68,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "75567b19937c5eb4ab53f3858b25c3dea04aff4370f969ed4b5e014cb16463c1"
+  "source_hash": "2ec58c8d328ac71a9d9275021c85fad3da2b72da6f97f0176ac7247c549a65cd"
 }
