@@ -6,6 +6,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 The code and data from fNIRS and EEG. Preprocessing was conducted in MATLAB, using EEGLAB and
 
+
+## Citation and contact
+
+strempfel, teja. "Emotion Experiment_fNIRS and EEG data Preprocessing". https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:30455372)
@@ -14,6 +19,17 @@ The code and data from fNIRS and EEG. Preprocessing was conducted in MATLAB, usi
 - Creators (repository metadata): strempfel, teja
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Komisija za etiko Pedagoške fakultete Univerze v Ljubljani (KEPeF) (12.4.2023).
+
+
+## At a glance
+
+- 1 participant(s); 1 SNIRF recording(s); task(s): unknown; device (sidecar): Artinis Medical Systems; sampling 50.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

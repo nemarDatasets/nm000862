@@ -26,13 +26,13 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.30455372.v1",
+      "DOI": "10.6084/m9.figshare.30455372.v1",
       "URL": "https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.12",
-  "Version": "1.0.12",
+  "HowToAcknowledge": "Please cite strempfel, teja. \"Emotion Experiment_fNIRS and EEG data Preprocessing\". https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372, and this NEMAR deposit.",
+  "DatasetVersion": "1.0.13",
+  "Version": "1.0.13",
   "EthicsApprovals": [
     "Komisija za etiko Pedagoške fakultete Univerze v Ljubljani (KEPeF) (12.4.2023)"
   ]
