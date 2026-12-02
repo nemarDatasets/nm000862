@@ -1,3 +1,7 @@
+1.0.14 2026-12-02
+  - Omitted 105 redundant and unconverted source files (including 932_3.oxy4 and .sfp) from sourcedata/figshare_30455372/.
+  - Removed stale no-licence boilerplate and updated README and sourcedata/README.
+
 1.0.13 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.

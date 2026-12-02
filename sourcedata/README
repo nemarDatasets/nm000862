@@ -1,6 +1,6 @@
 # sourcedata of this NEMAR copy
 
-## figshare_30455372/: the original release, exactly as downloaded
+## figshare_30455372/: selected provenance and metadata files from the source release
 
 - Source: figshare figshare:30455372, DOI https://doi.org/10.6084/m9.figshare.30455372.v1, URL https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372
 - Title (repository metadata): Emotion Experiment_fNIRS and EEG data Preprocessing
@@ -17,3 +17,6 @@ Every original file was screened (archives and office files member by member, HD
 - Dates and times: 0 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
 - The BIDS validator does not read sourcedata/.
 
+## Omitted source files (2026-12-02)
+
+- Omitted 105 redundant or unconverted source files (.oxy4, .sfp, .set, .mat, .m) from sourcedata/figshare_30455372/; converted BIDS fNIRS+EEG files for sub-932 are included and all original files remain at https://doi.org/10.6084/m9.figshare.30455372.v1.

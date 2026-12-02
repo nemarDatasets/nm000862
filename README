@@ -23,7 +23,7 @@ strempfel, teja. "Emotion Experiment_fNIRS and EEG data Preprocessing". https://
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
 - Ethics approvals recorded in dataset_description.json: Komisija za etiko Pedagoške fakultete Univerze v Ljubljani (KEPeF) (12.4.2023).
 
 
@@ -100,7 +100,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_30455372/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_30455372/: provenance and manifest files from the source release (redundant raw and unconverted EEG-only files omitted; available at https://doi.org/10.6084/m9.figshare.30455372.v1) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
