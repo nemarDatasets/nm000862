@@ -1,3 +1,10 @@
+1.0.15 2026-12-06
+  - dated 10 undated CHANGES entr(y/ies) from the git history.
+  - version and CHANGES history refreshed; release re-verified (validator, identifier screen, licence check, CI) with no data change.
+  - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
 1.0.14 2026-12-02
   - Omitted 105 redundant and unconverted source files (including 932_3.oxy4 and .sfp) from sourcedata/figshare_30455372/.
   - Removed stale no-licence boilerplate and updated README and sourcedata/README.
@@ -25,37 +32,37 @@
   - RecordingType set to epoched in 1 sidecars: each file is a short averaged response, not a continuous recording.
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.9
+1.0.9 2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.8
+1.0.8 2026-11-18
   - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.7
+1.0.7 2026-11-18
   - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
-1.0.6
+1.0.6 2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.5
-  - Name changed to "fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025)" (was "EEG and fNIRS during an emotion experiment (Strempfel 2025)")
+1.0.5 2026-11-14
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
-1.0.4
+1.0.4 2026-11-13
   - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
 
-1.0.3
+1.0.3 2026-11-08
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 51b99bd685de; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.6084_m9.figshare.30455372.v1.txt, LICENSE.txt (CC-BY).
 
-1.0.2
+1.0.2 2026-11-08
   - Added EEG: the EEGLAB recording of the fNIRS participant (sub-932, whole experiment) under sub-932/eeg/ as BrainVision, events from the EEGLAB events; the 50 EEG-only participants of the release are not added; code/modalities/ (converter and report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
-1.0.1
+1.0.1 2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (105 files, 9,267,687,807 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot a592a70c51, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
 
-1.0.0
+1.0.0 2026-11-05
   - Initial private NEMAR copy.
