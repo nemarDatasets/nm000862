@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "This dataset is a BIDS-NIRS conversion of a public figshare release containing fNIRS and EEG data from an emotion experiment. The converted copy includes one participant's continuous-wave fNIRS recording (Artinis OxySoft, 50 Hz, 758/844 nm, 16 channels) and the same participant's 32-channel EEG recording. Preprocessing in the original release was done in MATLAB with EEGLAB.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft system at 50 Hz using 758 and 844 nm wavelengths (2 receivers x 8 transmitters). The raw light-intensity tables were converted to SNIRF 1.1 without filtering or resampling. The participant's EEG (32 channels, 500 Hz) was converted from EEGLAB .set to BrainVision format.",
+  "description": "Simultaneous fNIRS and EEG recordings from an emotion experiment, released on figshare and converted to BIDS (SNIRF and BrainVision). This copy holds one participant with a raw continuous-wave fNIRS recording (Artinis OxySoft, 16 channels, 758/844 nm, 50 Hz) and the same participant's 32-channel EEG sampled at 500 Hz. The source release also contains EEGLAB data for 51 participants and MATLAB preprocessing scripts, which are not converted here.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers x 8 transmitters, wavelengths 758 and 844 nm, 50 Hz). Raw light-intensity values were written to SNIRF as CW amplitude channels without filtering or resampling. The 32-channel EEG, recorded at 500 Hz, was converted from EEGLAB format to BrainVision. Preprocessing in the original release used MATLAB with EEGLAB.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,19 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "emotion"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "multimodal neuroimaging"
-    },
-    {
-      "term": "SNIRF"
-    },
-    {
-      "term": "continuous-wave NIRS"
     }
   ],
   "related_identifiers": [
@@ -68,5 +68,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2ec58c8d328ac71a9d9275021c85fad3da2b72da6f97f0176ac7247c549a65cd"
+  "source_hash": "fc74e2b1e192a7451a488991f5903996a2d31630778281b3b28c554a326e9ee5"
 }
