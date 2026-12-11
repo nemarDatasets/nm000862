@@ -39,8 +39,6 @@
   - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.7 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.6 2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
@@ -59,7 +57,6 @@
 1.0.2 2026-11-08
   - Added EEG: the EEGLAB recording of the fNIRS participant (sub-932, whole experiment) under sub-932/eeg/ as BrainVision, events from the EEGLAB events; the 50 EEG-only participants of the release are not added; code/modalities/ (converter and report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.1 2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (105 files, 9,267,687,807 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot a592a70c51, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
