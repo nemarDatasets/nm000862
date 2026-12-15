@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "A NEMAR BIDS conversion of a public figshare release of simultaneous fNIRS and EEG data from an emotion experiment. This copy contains one participant's continuous-wave fNIRS recording (Artinis, 16 channels, 50 Hz, SNIRF) and the matching 32-channel EEG recording (500 Hz, BrainVision). Preprocessing of the original release was done in MATLAB with EEGLAB.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft device (2 receivers x 8 transmitters, wavelengths 758 and 844 nm, 50 Hz) and converted to SNIRF without filtering or resampling. The participant's EEG (32 channels, 500 Hz) was converted from EEGLAB .set to BrainVision format.",
+  "description": "This dataset contains simultaneous fNIRS and EEG recordings from an emotion experiment, with preprocessing performed in MATLAB using EEGLAB. This NEMAR copy converts the one available continuous-wave fNIRS recording (Artinis OxySoft, 50 Hz, 758/844 nm) to BIDS-NIRS (SNIRF) and adds the EEG of the same participant (32 channels, 500 Hz) in BrainVision format. It is a signal-identical conversion of the public figshare release.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system at 50 Hz with 2 receivers and 8 transmitters (758 and 844 nm). Raw light intensity was written to SNIRF without filtering or resampling. EEG (32 channels, 500 Hz) was converted from EEGLAB .set to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,10 +20,17 @@
       "term": "emotion"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -66,5 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3e2fdee46ca72dd12210b5447f3653f174069d6d0c7a5b76a9bd98cd6ea05e5e"
+  "source_hash": "069a62cfac248a84f70121b0ddc6074b18c678d6892769ec0fe02c1e6cb0e94f"
 }
