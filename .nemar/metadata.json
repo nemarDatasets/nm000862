@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "This dataset contains simultaneous fNIRS and EEG recordings from an emotion experiment, with preprocessing performed in MATLAB using EEGLAB. This NEMAR copy converts the one available continuous-wave fNIRS recording (Artinis OxySoft, 50 Hz, 758/844 nm) to BIDS-NIRS (SNIRF) and adds the EEG of the same participant (32 channels, 500 Hz) in BrainVision format. It is a signal-identical conversion of the public figshare release.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft system at 50 Hz with 2 receivers and 8 transmitters (758 and 844 nm). Raw light intensity was written to SNIRF without filtering or resampling. EEG (32 channels, 500 Hz) was converted from EEGLAB .set to BrainVision format.",
+  "description": "This dataset contains simultaneous-session fNIRS and EEG recordings from an emotion experiment, originally released on figshare and converted to BIDS-NIRS (SNIRF) with EEG added. The copy holds one participant with a continuous-wave fNIRS recording (Artinis, 50 Hz, 758/844 nm, 16 channels) and the matching EEG (500 Hz). The original release also includes MATLAB preprocessing scripts using EEGLAB.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft device (oxy4 format) at 50 Hz with wavelengths of 758 and 844 nm, and raw light intensity was converted to SNIRF CW amplitude channels. EEG was recorded at 500 Hz and converted from EEGLAB .set to BrainVision format. Preprocessing in the original release was done in MATLAB with EEGLAB.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,6 +22,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -73,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "069a62cfac248a84f70121b0ddc6074b18c678d6892769ec0fe02c1e6cb0e94f"
+  "source_hash": "67f63f986d44c579203035fad2e9bd463eede9b4ece50abc8dbbe22620b4f078"
 }
