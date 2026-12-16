@@ -9,7 +9,7 @@ The code and data from fNIRS and EEG. Preprocessing was conducted in MATLAB, usi
 
 ## Citation and contact
 
-strempfel, teja. "Emotion Experiment_fNIRS and EEG data Preprocessing". https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372. This deposit is a signal-identical BIDS conversion of that release.
+strempfel, teja. "Emotion Experiment_fNIRS and EEG data Preprocessing". https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -29,7 +29,7 @@ strempfel, teja. "Emotion Experiment_fNIRS and EEG data Preprocessing". https://
 
 ## At a glance
 
-- 1 participant(s); 1 SNIRF recording(s); task(s): unknown; device (sidecar): Artinis Medical Systems; sampling 50.0 Hz (conversion is signal-identical; details in Conversion below).
+- 1 participant(s); 1 SNIRF recording(s); task(s): unknown; device (sidecar): Artinis Medical Systems; sampling 50.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
