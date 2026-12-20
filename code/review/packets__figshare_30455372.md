@@ -96,7 +96,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "a592a70c51",
       "CodeURL": "https://github.com/nemarDatasets/nm000862/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR deposit"
     }
   ],
   "SourceDatasets": [
@@ -128,7 +128,7 @@ sub-932
 ```
 # Emotion Experiment_fNIRS and EEG data Preprocessing
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 
