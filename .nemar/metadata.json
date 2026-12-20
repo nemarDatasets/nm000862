@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "A multimodal emotion experiment dataset combining fNIRS and EEG recordings, converted to BIDS from a public figshare release. It contains one participant with a 16-channel continuous-wave fNIRS recording (Artinis OxySoft, 50 Hz) and a 32-channel BrainVision EEG recording (500 Hz) with 300 emotion-condition events (fear, neutral, disgust, joy). Upstream preprocessing used MATLAB with EEGLAB and FieldTrip.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft system at 758 and 844 nm and 50 Hz, and converted from .oxy4 to SNIRF. EEG was recorded with 32 channels at 500 Hz, and converted from EEGLAB .set to BrainVision format. Stimulus events were labeled by emotion condition (Strah, Nevtralno, Gnus, Veselje).",
+  "description": "Multimodal fNIRS and EEG recordings from an emotion experiment, converted to BIDS from a public figshare release. This deposit contains one participant (sub-932) with a 16-channel continuous-wave fNIRS recording (758 and 844 nm, 50 Hz) and a 32-channel EEG recording (500 Hz) with 300 emotion-condition events (fear, neutral, disgust, joy).",
+  "methods_description": "fNIRS data were recorded with an Artinis OxySoft system (50 Hz, wavelengths 758 and 844 nm) and converted from .oxy4 to SNIRF. EEG data (32 channels, 500 Hz) were converted from EEGLAB .set to BrainVision format, with stimulus events for the four emotion conditions (Strah, Nevtralno, Gnus, Veselje) exported to events.tsv. Upstream preprocessing used MATLAB with EEGLAB and FieldTrip.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "emotional stimuli"
+      "term": "emotion induction"
     }
   ],
   "related_identifiers": [
@@ -61,7 +61,6 @@
     ".json",
     ".md",
     ".py",
-    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
@@ -70,5 +69,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b9db14eb35fe6e3046b3d8be516e8436b4a5950423a8cc3d7c4488718a1d6f54"
+  "source_hash": "b88bacd5272f6058d1864424c241e0ceba0f8a9e1b948a2524dfb8673066c3e6"
 }
