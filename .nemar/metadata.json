@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "This dataset contains simultaneous fNIRS and EEG recordings from an emotion experiment, released with MATLAB preprocessing code (EEGLAB-based). This NEMAR copy is a BIDS conversion of the public figshare release. It contains one participant's continuous-wave fNIRS recording (Artinis OxySoft, 16 channels, 758/844 nm, 50 Hz) converted to SNIRF, plus that participant's EEG recorded at 500 Hz.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft system (2 receivers x 8 transmitters, 758 and 844 nm, 50 Hz sampling) and converted from raw .oxy4 files to SNIRF 1.1 without filtering or resampling. EEG (EEGLAB .set, 500 Hz) was converted to BrainVision format. Ethics approval was granted by the KEPeF ethics committee at the University of Ljubljana.",
+  "description": "A multimodal emotion experiment dataset combining fNIRS and EEG recordings, converted to BIDS from a public figshare release. It contains one participant with a 16-channel continuous-wave fNIRS recording (Artinis OxySoft, 50 Hz) and a 32-channel BrainVision EEG recording (500 Hz) with 300 emotion-condition events (fear, neutral, disgust, joy). Upstream preprocessing used MATLAB with EEGLAB and FieldTrip.",
+  "methods_description": "fNIRS was recorded with an Artinis OxySoft system at 758 and 844 nm and 50 Hz, and converted from .oxy4 to SNIRF. EEG was recorded with 32 channels at 500 Hz, and converted from EEGLAB .set to BrainVision format. Stimulus events were labeled by emotion condition (Strah, Nevtralno, Gnus, Veselje).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,22 +14,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
-      "term": "emotion"
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "emotional stimuli"
     }
   ],
   "related_identifiers": [
@@ -64,6 +61,7 @@
     ".json",
     ".md",
     ".py",
+    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
@@ -72,5 +70,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "14c246e831f18c9c7c35fe9997881d5f518d2acab5785855f80de7660a814e17"
+  "source_hash": "b9db14eb35fe6e3046b3d8be516e8436b4a5950423a8cc3d7c4488718a1d6f54"
 }
