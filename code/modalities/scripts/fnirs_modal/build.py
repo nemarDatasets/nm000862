@@ -44,13 +44,13 @@ def git_show(T, rev, path):
 
 
 def subject_map(T, rev, work_id):
-    """source code -> BIDS label, from the deposit's own sourcedata/subject_map.tsv (else conv/subject_map.tsv)."""
-    txt = git_show(T, rev, 'sourcedata/subject_map.tsv')
-    where = 'sourcedata/subject_map.tsv'
+    """source code -> BIDS label, from the deposit's own sourcedata/source_index.tsv (else conv/source_index.tsv)."""
+    txt = git_show(T, rev, 'sourcedata/source_index.tsv')
+    where = 'sourcedata/source_index.tsv'
     if txt is None:
-        p = f'{R6}/work/{work_id}/conv/subject_map.tsv'
+        p = f'{R6}/work/{work_id}/conv/source_index.tsv'
         txt = open(p).read()
-        where = 'conv/subject_map.tsv'
+        where = 'conv/source_index.tsv'
     rows = list(csv.DictReader(txt.splitlines(), delimiter='\t'))
     if not rows or 'bids_label' not in rows[0]:
         raise ValueError(f'subject map without bids_label column ({where})')

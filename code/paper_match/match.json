@@ -150,7 +150,7 @@
   },
   "source_maps": [
    {
-    "file": "sourcedata/subject_map.tsv",
+    "file": "sourcedata/source_index.tsv",
     "rows": 1,
     "sha256": "68756376edde0f7f4a55bc97c4a8455703e2f05e22c1c108b7fa95363186f685",
     "old_map_rows": 1,

@@ -6,7 +6,7 @@
 - Title (repository metadata): Emotion Experiment_fNIRS and EEG data Preprocessing
 - Retrieved: 2026 by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Retained files in sourcedata/ (7 provenance/manifest files): sourcedata/README, sourcedata/LICENCE-source.txt, sourcedata/subject_map.tsv, sourcedata/figshare_30455372/MANIFEST.tsv, sourcedata/figshare_30455372/EXCLUDED.tsv, sourcedata/paper/10.6084_m9.figshare.30455372.v1.txt, and sourcedata/paper/LICENSE.txt.
+- Retained files in sourcedata/ (7 provenance/manifest files): sourcedata/README, sourcedata/LICENCE-source.txt, sourcedata/source_index.tsv, sourcedata/figshare_30455372/MANIFEST.tsv, sourcedata/figshare_30455372/EXCLUDED.tsv, sourcedata/paper/10.6084_m9.figshare.30455372.v1.txt, and sourcedata/paper/LICENSE.txt.
 - Checksums: figshare_30455372/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 106}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 108 files) are not part of the release and are not included.
 

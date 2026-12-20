@@ -29,14 +29,14 @@ Code and multimodal recordings from an emotion experiment with fNIRS and EEG (pr
 - `sub-932/nirs/`: fNIRS SNIRF recording (`16` channels at `50` Hz), `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `sub-932/eeg/`: BrainVision EEG triplet (`.vhdr`, `.vmrk`, `.eeg`; `32` channels at `500` Hz), `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` (300 events).
 - `derivatives/neuralreport/`: 4-file automated quality-control report (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
-- `sourcedata/`: 7 regular-Git provenance and manifest files (`sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/subject_map.tsv`, `sourcedata/figshare_30455372/MANIFEST.tsv`, `sourcedata/figshare_30455372/EXCLUDED.tsv`, `sourcedata/paper/10.6084_m9.figshare.30455372.v1.txt`, and `sourcedata/paper/LICENSE.txt`). The 50 EEG-only `.set` files without paired fNIRS, FieldTrip `.mat` files, and `.sfp` cap file remain at https://doi.org/10.6084/m9.figshare.30455372.v1.
+- `sourcedata/`: 7 regular-Git provenance and manifest files (`sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/source_index.tsv`, `sourcedata/figshare_30455372/MANIFEST.tsv`, `sourcedata/figshare_30455372/EXCLUDED.tsv`, `sourcedata/paper/10.6084_m9.figshare.30455372.v1.txt`, and `sourcedata/paper/LICENSE.txt`). The 50 EEG-only `.set` files without paired fNIRS, FieldTrip `.mat` files, and `.sfp` cap file remain at https://doi.org/10.6084/m9.figshare.30455372.v1.
 - `code/`: Reproducible BIDS-NIRS (`code/conversion/`) and EEG modality (`code/modalities/`) conversion scripts, processing scripts (`code/processing/`), quality checks (`code/qc/`), and verification records (`code/paper_match/`, `code/review/`).
 
 ## Conversion and data provenance
 
 - **fNIRS (`sub-932/nirs/`)**: Converted from raw Artinis OxySoft `932_3.oxy4` (OxySoft v3.2.72, `SampleRate = 50` Hz, 1,559 samples, `DPF = 6.0`, wavelengths `758.0` and `844.0` nm) to SNIRF 1.1 (`NIRSCWAMPLITUDE`, **16** active channels; unused constant-fill receiver/laser pairs and 1 uncalibrated ADC column omitted) without filtering, resampling, or rescaling. Optode positions were not embedded in `932_3.oxy4` (template 105) and are recorded as `NaN` in SNIRF and `n/a` in `optodes.tsv`. The `.oxy4` file contains 0 event markers.
 - **EEG (`sub-932/eeg/`)**: Converted from `Subject_932_eeg.set` (EEGLAB MATLAB v7.3, **32** EEG channels at **500 Hz**, microvolts) to BrainVision format with read-back equality within float32 precision and all 300 EEGLAB stimulus events (`Strah`, `Nevtralno`, `Gnus`, `Veselje` — Slovenian for fear, neutral, disgust, joy) written to `sub-932/eeg/sub-932_task-unknown_events.tsv`. `PowerLineFrequency` and `EEGReference` are `n/a` (not stated in source).
-- **Mapping**: `sourcedata/subject_map.tsv` records the public source code to BIDS label (`sub-932`).
+- **Mapping**: `sourcedata/source_index.tsv` records the public source code to BIDS label (`sub-932`).
 
 ## Known limitations
 
