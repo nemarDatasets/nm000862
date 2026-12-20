@@ -19,7 +19,7 @@ LABELS = {'Strah': 'fear', 'Nevtralno': 'neutral', 'Gnus': 'disgust', 'Veselje':
 
 
 def convert(ctx):
-    sys.path.insert(0, '/work/pt')   # pymatreader (MATLAB 7.3 .set), installed by bin/convert_one.sh
+    sys.path.insert(0, './work_dir')   # pymatreader (MATLAB 7.3 .set), installed by bin/convert_one.sh
     import mne
     mne.set_log_level('ERROR')
     files = sorted(f for f in os.listdir(ctx.release) if RX.match(f))

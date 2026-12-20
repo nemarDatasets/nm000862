@@ -1,119 +1,44 @@
 # Emotion Experiment_fNIRS and EEG data Preprocessing
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+NEMAR multimodal BIDS (`BIDSVersion` `1.10.0`, fNIRS SNIRF and EEG BrainVision) release converted from the public figshare dataset (`10.6084/m9.figshare.30455372.v1`). Please cite the original release.
 
-## Original description (repository metadata, shortened)
+## Original description (repository metadata)
 
-The code and data from fNIRS and EEG. Preprocessing was conducted in MATLAB, using EEGLAB and
+Code and multimodal recordings from an emotion experiment with fNIRS and EEG (preprocessing in the upstream release was conducted in MATLAB using EEGLAB and FieldTrip; this deposit converts the fNIRS and EEG signals of participant `sub-932` to BIDS).
 
+## Citation and source
 
-## Citation and contact
-
-strempfel, teja. "Emotion Experiment_fNIRS and EEG data Preprocessing". https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372. This deposit is a converted from upstream recordings BIDS conversion of that release.
-
-## Source
-
-- Repository: figshare (figshare:30455372)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.30455372.v1
-- URL: https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372
-- Creators (repository metadata): strempfel, teja
-- Publication year: 2025
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: Komisija za etiko Pedagoške fakultete Univerze v Ljubljani (KEPeF) (12.4.2023).
-
+- **Creator**: strempfel, teja (2025), *"Emotion Experiment_fNIRS and EEG data Preprocessing"*, figshare (`figshare:30455372`, Version `1`)
+- **Dataset DOI**: https://doi.org/10.6084/m9.figshare.30455372.v1
+- **URL**: https://figshare.com/articles/dataset/Emotion_Experiment_fNIRS_and_EEG_data_Preprocessing/30455372
+- **Licence**: `CC-BY-4.0` (full official legal text in `LICENSE`)
+- **Ethics approval**: Komisija za etiko Pedagoške fakultete Univerze v Ljubljani (KEPeF; Ethics Commission of the Faculty of Education, University of Ljubljana) (12.4.2023)
 
 ## At a glance
 
-- 1 participant(s); 1 SNIRF recording(s); task(s): unknown; device (sidecar): Artinis Medical Systems; sampling 50.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- **Participants**: **1** (`sub-932`, the participant in the upstream release with paired fNIRS and EEG data)
+- **BIDS recordings**: **2** recordings across 2 modalities (`nirs` and `eeg`):
+  - **fNIRS (`sub-932/nirs/sub-932_task-unknown_run-03_nirs.snirf`)**: **1** continuous-wave SNIRF recording (`31.18` s / `0.009` h), **16** channels (`NIRSCWAMPLITUDE`: 2 receivers x 8 transmitters at 758.0 and 844.0 nm), sampled at **50 Hz** (`50.0` Hz) on an Artinis OxySoft system.
+  - **EEG (`sub-932/eeg/sub-932_task-unknown_eeg.vhdr`)**: **1** continuous BrainVision EEG recording (`0.719` h), **32** EEG channels (microvolts, 32-bit float), sampled at **500 Hz** (`500.0` Hz), with 300 emotion-condition events (`Strah`, `Nevtralno`, `Gnus`, `Veselje`).
 
-## Contents of this copy
+## Directory layout
 
-- Recordings converted: 1 of 1 selected (table files in the release); subjects: 1; total duration: 0.009 h.
-- fNIRS recording files found by the census, by format: {'table': 1}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'set': 51, 'mat': 51, 'm': 2, 'sfp': 1}. They stay available from the source repository.
-- Not converted: the EEG (.set) of the 50 participants without fNIRS, FieldTrip event .mat files, MATLAB preprocessing scripts. The EEG of the fNIRS participant is included (section 'EEG (added to this copy)').
-- Tasks (BIDS task labels): unknown.
-- Device (census): Artinis.
-- Signal type (census): raw (Artinis OxySoft .oxy).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 16}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+- `dataset_description.json`: BIDS dataset metadata, `CC-BY-4.0` licence, institutional ethics approval, `GeneratedBy` provenance, and pinned `SourceDatasets` (`Version: "1"`).
+- `README`, `CHANGES`, `LICENSE`: Dataset overview, tab-delimited version changelog, and official `CC-BY-4.0` legal text.
+- `participants.tsv` and `participants.json`: **1** participant row (`sub-932`).
+- `sub-932/nirs/`: fNIRS SNIRF recording (`16` channels at `50` Hz), `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sub-932/eeg/`: BrainVision EEG triplet (`.vhdr`, `.vmrk`, `.eeg`; `32` channels at `500` Hz), `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` (300 events).
+- `derivatives/neuralreport/`: 4-file automated quality-control report (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
+- `sourcedata/`: 7 regular-Git provenance and manifest files (`sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/subject_map.tsv`, `sourcedata/figshare_30455372/MANIFEST.tsv`, `sourcedata/figshare_30455372/EXCLUDED.tsv`, `sourcedata/paper/10.6084_m9.figshare.30455372.v1.txt`, and `sourcedata/paper/LICENSE.txt`). The 50 EEG-only `.set` files without paired fNIRS, FieldTrip `.mat` files, and `.sfp` cap file remain at https://doi.org/10.6084/m9.figshare.30455372.v1.
+- `code/`: Reproducible BIDS-NIRS (`code/conversion/`) and EEG modality (`code/modalities/`) conversion scripts, processing scripts (`code/processing/`), quality checks (`code/qc/`), and verification records (`code/paper_match/`, `code/review/`).
 
-## Participants
+## Conversion and data provenance
 
-- participants.tsv lists the 1 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- **fNIRS (`sub-932/nirs/`)**: Converted from raw Artinis OxySoft `932_3.oxy4` (OxySoft v3.2.72, `SampleRate = 50` Hz, 1,559 samples, `DPF = 6.0`, wavelengths `758.0` and `844.0` nm) to SNIRF 1.1 (`NIRSCWAMPLITUDE`, **16** active channels; unused constant-fill receiver/laser pairs and 1 uncalibrated ADC column omitted) without filtering, resampling, or rescaling. Optode positions were not embedded in `932_3.oxy4` (template 105) and are recorded as `NaN` in SNIRF and `n/a` in `optodes.tsv`. The `.oxy4` file contains 0 event markers.
+- **EEG (`sub-932/eeg/`)**: Converted from `Subject_932_eeg.set` (EEGLAB MATLAB v7.3, **32** EEG channels at **500 Hz**, microvolts) to BrainVision format with read-back equality within float32 precision and all 300 EEGLAB stimulus events (`Strah`, `Nevtralno`, `Gnus`, `Veselje` — Slovenian for fear, neutral, disgust, joy) written to `sub-932/eeg/sub-932_task-unknown_events.tsv`. `PowerLineFrequency` and `EEGReference` are `n/a` (not stated in source).
+- **Mapping**: `sourcedata/subject_map.tsv` records the public source code to BIDS label (`sub-932`).
 
-## Conversion
+## Known limitations
 
-- signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: 1 gap(s) in the file sample counter (OxySoft dropped samples); the time vector is sample index / SampleRate as OxySoft displays it; 1 receiver/laser pair(s) hold one constant value over all 1559 samples (not measured; OxySoft wrote no fill value) and are not written; Artinis oxy4 (Oxysoft version 3.2.72); raw light intensity per receiver/laser pair; wavelength = nominal of the laser group (measured per-laser values [758.0, 844.0] nm).
-
-## Data provenance
-
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Wavelengths (nm) | 758.0, 844.0 | 932_3.oxy4 header <Laser><Wavelength> (read by scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release f... | Laser Wavelength values in header: [758.0, 844.0] (16 lasers, alternating 844/758) | stated |
-| Sampling frequency (Hz) | 50.0 | 932_3.oxy4 header <SampleRate> | SampleRate 50 | stated |
-| Device | Artinis (OxySoft device type 3, serial 18033; model not named in the release) | 932_3.oxy4 header <Device> | Device ID="18033" type="3"; Application Oxysoft version 3.2.72 | stated |
-| Channel kinds | raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per (... | scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md) | oxy4 record = uint32 sample counter + [rx][laser] uint16 + nADC float32 | stated |
-| Channel layout | per sample: uint32 counter, then receiver-major [rx][laser] uint16 counts, th... | a release file (.md) | 932_3.oxy4: 112248 B = 1559 x 72 (4 + 2x16x2 + 4) | stated |
-| Path length | sd_distance_mm=None; dpf=6.0 | 932_3.oxy4 header <DPF> | DPF 6, 6 | stated |
-
-- Wavelengths (nm): Release script Preprocessing_fNIRS_data_Emotion_experiment.m lines 117-132 names the channels 'Rx1-Tx1 [844nm]' ... 'Rx2-Tx8 [758nm]' (same values)
-- Sampling frequency (Hz): nbSamples 1559 / 50 Hz = 31.18 s = census duration
-- Device: model (e.g. OctaMon/Brite) not stated; 2 receivers x 8 transmitters (16 lasers) per header nRx/nTx
-- Channel kinds: {16: 1} channels written (unused rx/laser pairs hold fill 19265 or one constant value and are dropped; 16 = 2 rx x 8 lasers, matching the release script channel list); 1 ADC channel not converted
-- Path length: source-detector distance not in the file (optode template 105 is not embedded)
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (d) montage / 10-10 names only.
-
-## Events
-
-- 0 events over all runs.
-- The converted files carry no events. the oxy4 header has no events; per-subject events_<id>_ft.mat (FieldTrip) in the release are not mapped
-
-## Known gaps
-
-- no associated paper identified.
-- only 1 of the release subjects has fNIRS raw data (.oxy4).
-- no optode positions (template 105 not embedded).
-- one dropped sample in the file counter (OxySoft gap; time = index / SampleRate).
-
-## EEG (added to this copy)
-
-- The release holds EEGLAB EEG for 51 participants but fNIRS for one participant only (sub-932 in this copy). The EEG of that participant (Subject_932_eeg.set) was added as sub-932/eeg/sub-932_task-unknown_eeg.vhdr; it covers the whole experiment (0.719 h, 500.0 Hz) and has the task label of the fNIRS file ('unknown') but no run label, because nothing in the release ties it to the fNIRS file's run 3. The fNIRS file has no events, so no sync could be checked.
-- Not added: the EEG of the 50 other participants (no fNIRS recording exists for them) and the FieldTrip event files; they stay in the source release.
-- The .set file is MATLAB 7.3 and was written as BrainVision (32-bit float, microvolts): {'eeg': 32} channels, names as in the release; the read-back equals the source data within float32 precision. The EEGLAB channel locations (template positions) and the release's Chanlocs_EEG_fNIRS_cap_setup.sfp are not added.
-- Units: microvolts as stated in the EEGLAB file (EEGLAB stores microvolts) (MNE reads volts). Median absolute EEG value per recording 15.076-15.076 microvolts; median absolute deviation from the channel median 15.046-15.046 microvolts; median sample-to-sample change 2.224-2.224 microvolts (first 60 s).
-- Events: the 300 EEGLAB events of the file (trial_type as in the release: Strah, Nevtralno, Gnus, Veselje; Slovenian for fear, neutral, disgust, joy).
-- PowerLineFrequency: n/a (from the EEG spectrum); EEGReference: not stated in the release (n/a).
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/figshare_30455372/: provenance and manifest files from the source release (redundant raw and unconverted EEG-only files omitted; available at https://doi.org/10.6084/m9.figshare.30455372.v1) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-
-## Paper and verification
-
-- Repository record: strempfel, teja (first author) (2025). Emotion Experiment_fNIRS and EEG data Preprocessing. https://doi.org/10.6084/m9.figshare.30455372.v1
-- Association with this dataset: no-paper (data statement: figshare record 'Emotion Experiment_fNIRS and EEG data Preprocessing' (this release) / deposit ReferencesAndLinks doi:10.6084/m9.figshare.304553 [...]; authors: strempfel, teja / deposit Authors: strempfel, teja).
-- Checked against this deposit at commit 51b99bd685de (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.30455372.v1.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (0): nothing.
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 1 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+- No peer-reviewed article is linked to the upstream figshare deposit; metadata verification in `code/paper_match/MATCH.md` compares against the DataCite repository record (`sourcedata/paper/10.6084_m9.figshare.30455372.v1.txt`).
+- Only 1 upstream participant (`sub-932`) has raw fNIRS data (`932_3.oxy4`), and nothing in the upstream release aligns the 31.18 s fNIRS `run-03` file onto a specific timestamp within the 0.719 h whole-experiment EEG recording.

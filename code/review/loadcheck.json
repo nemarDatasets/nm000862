@@ -6,7 +6,7 @@
   {
    "file": "sub-932/nirs/sub-932_task-unknown_run-3_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-932_task-unknown_run-3.\n\nThe search strings were:\n/voyager/ceph/groups/s",
+    "Did not find any events.tsv associated with sub-932_task-unknown_run-3.\n\nThe search strings were:\n<PATH_TO_DATA>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
    "n_ch": 16,
