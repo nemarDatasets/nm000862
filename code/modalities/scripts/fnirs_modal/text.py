@@ -9,12 +9,12 @@ import json
 import re
 
 SECTION_RX = re.compile(r'^## (Added modalities|EEG|Physiology|Motion)\b', re.M)
-CODE_URL = 'https://github.com/eegdash/ieeg-discovery-agent/tree/fnirs-modal-1108/scripts/fnirs_modal'
+CODE_URL = 'https://github.com/nemarDatasets/nm000862/tree/main/code/modalities'
 
 
 def generated_by(commit: str, modalities) -> dict:
     return {
-        'Name': 'fnirs_modal modality complement (ieeg-discovery-agent, scripts/fnirs_modal)',
+        'Name': 'fnirs_modal modality complement',
         'Version': commit[:10],
         'CodeURL': CODE_URL,
         'Description': ('Adds the ' + ', '.join(modalities) + ' recordings of the same public release to this private '

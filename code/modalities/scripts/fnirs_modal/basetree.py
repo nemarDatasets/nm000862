@@ -6,7 +6,7 @@ hold the whole deposit. This module rebuilds it from git without a checkout:
   (inode and size checked), so no data is copied and corr_commit.py finds the same SHA256E key again;
 - plain blobs are written byte for byte;
 - paths corr_commit.py keeps from the base anyway are skipped: sourcedata/**, .nemar/**, .github/** and code/** except
-  code/summary* (corr_commit.py removes code/summary* when the new tree lacks it, so those are written). The enrich lane's
+  code/summary* (corr_commit.py removes code/summary* when the new tree lacks it, so those are written). The metadata-enrichment step's
   code/ (conversion code, review reports) passed its own gates; leaving it out of the new tree keeps the correction
   pre-gates (deno, datescan, fnirs privacy) on the BIDS content and on the files this lane adds;
 - the README is cut before the enrich section ('## Source data, code and quality checks ...'), which corr_commit.py

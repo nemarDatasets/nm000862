@@ -14,7 +14,7 @@
         844.0
       ],
       "Confidence": "stated",
-      "Source": "932_3.oxy4 header <Laser><Wavelength> (read by scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
+      "Source": "932_3.oxy4 header <Laser><Wavelength> (read by scripts/fnirs_bids/readers_artinis.py from Artinis OxySoft header",
       "Quote": "Laser Wavelength values in header: [758.0, 844.0] (16 lasers, alternating 844/758)",
       "Note": "Release script Preprocessing_fNIRS_data_Emotion_experiment.m lines 117-132 names the channels 'Rx1-Tx1 [844nm]' ... 'Rx2-Tx8 [758nm]' (same values)"
     },
@@ -35,7 +35,7 @@
     "channel_kinds": {
       "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per (transmitter optode, receiver, nominal wavelength); values = detector ADC counts",
       "Confidence": "stated",
-      "Source": "scripts/fnirs_bids/readers_artinis.py (branch fnirs-facts-readers, commit b7bec7c); byte layout in a release file (.md)",
+      "Source": "scripts/fnirs_bids/readers_artinis.py from Artinis OxySoft header",
       "Quote": "oxy4 record = uint32 sample counter + [rx][laser] uint16 + nADC float32",
       "Note": "{16: 1} channels written (unused rx/laser pairs hold fill 19265 or one constant value and are dropped; 16 = 2 rx x 8 lasers, matching the release script channel list); 1 ADC channel not converted"
     },
