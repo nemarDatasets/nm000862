@@ -16,7 +16,7 @@ import re
 
 DATE_RX = re.compile(r'^\s*(\d{4})-(\d{2})-(\d{2})')
 MON = '(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*'
-# date patterns of R6/bin/fnirs_datescan.py (dep1024b_datescrub) and fnirs_bids.privacy, used to redact free-text comments
+# date patterns of work_logs/record (dep1024b_datescrub) and fnirs_bids.privacy, used to redact free-text comments
 TEXT_DATES = [
     re.compile(r'\b(\d{1,2})[ -]' + MON + r'[ -](\d{2,4})\b', re.I),
     re.compile(r'\b' + MON + r' +(\d{1,2}),? +(\d{4})\b', re.I),
@@ -80,7 +80,7 @@ def anonymise_edf(path: str, policy: str) -> dict:
 
 
 def edf_header_ok(path: str) -> bool:
-    """Same acceptance rule as R6/bin/fnirs_datescan.py."""
+    """Same acceptance rule as work_logs/record"""
     h = open(path, 'rb').read(256).decode('latin-1')
     pat, rec, sd = h[8:88].strip(), h[88:168].strip(), h[168:176]
     ok_pat = pat == '' or pat.split()[0:4] == ['X', 'X', 'X', 'X'] or set(pat.replace(' ', '')) <= {'X'}

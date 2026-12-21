@@ -5,12 +5,12 @@
       DIR/README_SECTION.md, DIR/readme_replace.json, DIR/CHANGES.txt, DIR/generatedby.json, DIR/report.json
   python -m fnirs_modal.build assemble --work-id ID --addon DIR --out N [--rev REV]
       N = deposit tree at REV (basetree) + DIR/tree/** + README section + GeneratedBy entry; N is the input of
-      R6/l9/bin/correct_deposit.sh
+      work_logs/record
   python -m fnirs_modal.build check    --work-id ID --tree N --addon DIR --out JSON
       read every added file back (EEG with mne_bids.read_raw_bids, physio/motion by parsing), compare with the source
       numbers recorded at conversion, run the campaign's text scans on the added text files
 
-REV defaults to origin/main of R6/work/<ID>/bids (the caller fetches first). Nothing here pushes or uploads.
+REV defaults to origin/main of work_logs/record<ID>/bids (the caller fetches first). Nothing here pushes or uploads.
 """
 from __future__ import annotations
 

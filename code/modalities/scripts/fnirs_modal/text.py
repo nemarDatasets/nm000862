@@ -1,6 +1,6 @@
 """README section, README sentence replacements, GeneratedBy entry and CHANGES text for an added modality.
 
-No dates and no checksums are written into any text of the tree: the campaign's pre-gates (R6/bin/fnirs_datescan.py and
+No dates and no checksums are written into any text of the tree: the campaign's pre-gates (work_logs/record and
 fnirs_bids.privacy) count every date-like string whose day is not 01, and long hex strings can contain such digit runs.
 """
 from __future__ import annotations
@@ -43,7 +43,7 @@ def apply_readme(readme: str, section: str, replace=()) -> str:
 
 
 # The two campaign scans this text must pass, reproduced exactly:
-# (a) R6/bin/fnirs_datescan.py = dep1024b_datescrub PATS (a hit unless it starts/ends with 01 ...) + dd.mm.yy(yy) with a
+# (a) work_logs/record = dep1024b_datescrub PATS (a hit unless it starts/ends with 01 ...) + dd.mm.yy(yy) with a
 #     day 02-31 and a month 01-12; (b) fnirs_bids.privacy date patterns (a hit unless the day group is 1).
 _MON = "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
 _PATS = [re.compile(r"\b(\d{1,2}) " + _MON + r" (\d{4})\b"),

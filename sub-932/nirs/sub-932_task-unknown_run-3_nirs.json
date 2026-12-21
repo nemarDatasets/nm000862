@@ -7,54 +7,5 @@
   "RecordingDuration": 31.18,
   "RecordingType": "continuous",
   "Manufacturer": "Artinis Medical Systems",
-  "FactsProvenance": {
-    "wavelengths": {
-      "Value": [
-        758.0,
-        844.0
-      ],
-      "Confidence": "stated",
-      "Source": "932_3.oxy4 header <Laser><Wavelength> (read by scripts/fnirs_bids/readers_artinis.py from Artinis OxySoft header",
-      "Quote": "Laser Wavelength values in header: [758.0, 844.0] (16 lasers, alternating 844/758)",
-      "Note": "Release script Preprocessing_fNIRS_data_Emotion_experiment.m lines 117-132 names the channels 'Rx1-Tx1 [844nm]' ... 'Rx2-Tx8 [758nm]' (same values)"
-    },
-    "sampling_frequency": {
-      "Value": 50.0,
-      "Confidence": "stated",
-      "Source": "932_3.oxy4 header <SampleRate>",
-      "Quote": "SampleRate 50",
-      "Note": "nbSamples 1559 / 50 Hz = 31.18 s = census duration"
-    },
-    "device": {
-      "Value": "Artinis (OxySoft device type 3, serial 18033; model not named in the release)",
-      "Confidence": "stated",
-      "Source": "932_3.oxy4 header <Device>",
-      "Quote": "Device ID=\"18033\" type=\"3\"; Application Oxysoft version 3.2.72",
-      "Note": "model (e.g. OctaMon/Brite) not stated; 2 receivers x 8 transmitters (16 lasers) per header nRx/nTx"
-    },
-    "channel_kinds": {
-      "Value": "raw CW light intensity (SNIRF dataType 1, NIRSCWAMPLITUDE), one channel per (transmitter optode, receiver, nominal wavelength); values = detector ADC counts",
-      "Confidence": "stated",
-      "Source": "scripts/fnirs_bids/readers_artinis.py from Artinis OxySoft header",
-      "Quote": "oxy4 record = uint32 sample counter + [rx][laser] uint16 + nADC float32",
-      "Note": "{16: 1} channels written (unused rx/laser pairs hold fill 19265 or one constant value and are dropped; 16 = 2 rx x 8 lasers, matching the release script channel list); 1 ADC channel not converted"
-    },
-    "layout": {
-      "Value": "per sample: uint32 counter, then receiver-major [rx][laser] uint16 counts, then nADC float32",
-      "Confidence": "stated",
-      "Source": "a release file (.md)",
-      "Quote": "932_3.oxy4: 112248 B = 1559 x 72 (4 + 2x16x2 + 4)"
-    },
-    "path_length": {
-      "Value": {
-        "sd_distance_mm": null,
-        "dpf": 6.0
-      },
-      "Confidence": "stated",
-      "Source": "932_3.oxy4 header <DPF>",
-      "Quote": "DPF 6, 6",
-      "Note": "source-detector distance not in the file (optode template 105 is not embedded)"
-    }
-  },
   "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
