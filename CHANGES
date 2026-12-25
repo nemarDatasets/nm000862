@@ -1,5 +1,8 @@
+1.0.19	2026-12-25
+  - Reconciled the version history and paired subset with figshare v1. Documented EEG acquisition, the short fNIRS segment and the thesis approval. Named the emotion task and defined the stimulus conditions.
+  - The December 25 administrative update removed the original source directory. Recording content is unchanged.
+
 1.0.18	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Renamed sourcedata/subject_map.tsv to sourcedata/source_index.tsv (preserving numeric public source-file index mapping).
   - Added English translation parenthetical alongside verbatim Slovenian institutional ethics board name in EthicsApprovals (KEPeF; Ethics Commission of the Faculty of Education, University of Ljubljana).
   - Coarsened day-level retrieval timestamps to year-only in sourcedata/ text files for single-participant privacy compliance and reconciled sourcedata/README file inventory.
@@ -52,12 +55,13 @@
   - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.7	2026-11-18
+  - Historical version retained without a detailed change note.
 
 1.0.6	2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.5	2026-11-14
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS and EEG during an emotion experiment in one participant (Strempfel 2025).
+  - Updated the title in this historical release. The current title follows the source record.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.4	2026-11-13

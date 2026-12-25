@@ -1,0 +1,28 @@
+{
+  "TaskName": "emotion",
+  "Manufacturer": "g.tec medical engineering GmbH",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 2587.112,
+  "RecordingType": "continuous",
+  "EEGReference": "A2 (right earlobe at acquisition)",
+  "EEGGround": "AFz",
+  "EEGPlacementScheme": "10/5",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "g.Nautilus RESEARCH",
+  "HardwareFilters": {
+    "Highpass": {
+      "CutoffFrequency": 0.1
+    },
+    "Notch": {
+      "LowerFrequency": 48,
+      "UpperFrequency": 52
+    }
+  }
+}

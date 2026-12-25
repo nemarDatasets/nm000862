@@ -1,2 +1,2 @@
 file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
-sub-932/nirs/sub-932_task-unknown_run-3_nirs.snirf	932	16	4d79cc376943	0.995214	0.250276	0.0	0.0	0.0	1.49378	n/a	n/a	n/a
+sub-932/nirs/sub-932_task-emotion_run-3_nirs.snirf	932	16	4d79cc376943	0.995214	0.250276	0.0	0.0	0.0	1.49378	n/a	n/a	n/a
