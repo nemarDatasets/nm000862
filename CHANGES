@@ -1,4 +1,5 @@
 1.0.18	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Renamed sourcedata/subject_map.tsv to sourcedata/source_index.tsv (preserving numeric public source-file index mapping).
   - Added English translation parenthetical alongside verbatim Slovenian institutional ethics board name in EthicsApprovals (KEPeF; Ethics Commission of the Faculty of Education, University of Ljubljana).
   - Coarsened day-level retrieval timestamps to year-only in sourcedata/ text files for single-participant privacy compliance and reconciled sourcedata/README file inventory.
