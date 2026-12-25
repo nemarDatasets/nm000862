@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "Multimodal fNIRS and EEG recordings from an emotion experiment, converted to BIDS from a public figshare release. The deposit contains one participant with a 16-channel continuous-wave fNIRS recording (Artinis OxySoft, 50 Hz) and a 32-channel EEG recording (500 Hz) with 300 emotion-condition events (fear, neutral, disgust, joy). Upstream preprocessing used MATLAB with EEGLAB and FieldTrip.",
-  "methods_description": "fNIRS was recorded with an Artinis OxySoft system at 50 Hz using wavelengths of 758 and 844 nm and 16 channels, and converted to SNIRF. EEG was recorded with 32 channels at 500 Hz from an EEGLAB .set file and converted to BrainVision format. Emotion-condition events (Strah, Nevtralno, Gnus, Veselje) were exported to events.tsv.",
+  "description": "A BIDS conversion of the paired EEG and fNIRS subset from a passive image-viewing emotion study, containing one participant with both modalities. The EEG recording (32 channels, 500 Hz) includes 300 stimulus events across fear, neutral, disgust and joy conditions, while the fNIRS recording is a short 16-channel continuous-wave segment. The data derive from a figshare deposit associated with a University of Ljubljana thesis.",
+  "methods_description": "EEG was recorded with a g.tec g.Nautilus RESEARCH system (32 channels, 500 Hz, A2 reference, AFz ground; 0.1 Hz high-pass and 48-52 Hz notch) and exported to BrainVision format. fNIRS was recorded with an Artinis OctaMon+ (16 continuous-wave channels, 50 Hz, two wavelengths) and stored in SNIRF format. Participants passively viewed emotional and neutral images.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -11,25 +11,19 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
-    },
-    {
       "term": "EEG"
     },
     {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+      "term": "fNIRS"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "emotion"
     },
     {
-      "term": "emotional stimuli"
+      "term": "passive image viewing"
     },
     {
-      "term": "SNIRF"
+      "term": "multimodal"
     }
   ],
   "related_identifiers": [
@@ -72,5 +66,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e20798b9a416e8713765d31336518794eeff732138d5c627948b9c0346511137"
+  "source_hash": "b0ea586c946ba6d6ed8cfa21f8453c48d83544f606d4321bf7591b87879a29c3"
 }
