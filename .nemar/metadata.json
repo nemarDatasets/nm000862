@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "A BIDS conversion of the paired EEG and fNIRS subset from a passive image-viewing emotion study, containing one participant with both modalities. The EEG recording (32 channels, 500 Hz) includes 300 stimulus events across fear, neutral, disgust and joy conditions, while the fNIRS recording is a short 16-channel continuous-wave segment. The data derive from a figshare deposit associated with a University of Ljubljana thesis.",
-  "methods_description": "EEG was recorded with a g.tec g.Nautilus RESEARCH system (32 channels, 500 Hz, A2 reference, AFz ground; 0.1 Hz high-pass and 48-52 Hz notch) and exported to BrainVision format. fNIRS was recorded with an Artinis OctaMon+ (16 continuous-wave channels, 50 Hz, two wavelengths) and stored in SNIRF format. Participants passively viewed emotional and neutral images.",
+  "description": "A BIDS conversion of the paired EEG and fNIRS subset of a passive image-viewing emotion study. It includes one participant with a 32-channel EEG recording and a short 16-channel continuous-wave fNIRS segment, recorded while viewing fear, disgust, joy and neutral images. The data derive from a figshare deposit accompanying a University of Ljubljana thesis.",
+  "methods_description": "EEG was recorded with a g.tec g.Nautilus RESEARCH system (32 channels, 500 Hz, A2 reference, AFz ground, 0.1 Hz high-pass and 48-52 Hz notch) and exported to BrainVision format. fNIRS was recorded with an Artinis OctaMon+ (16 continuous-wave channels, two wavelengths, 50 Hz) and stored in SNIRF. Participants passively viewed 300 emotional and neutral images, 75 per condition.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -66,5 +66,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b0ea586c946ba6d6ed8cfa21f8453c48d83544f606d4321bf7591b87879a29c3"
+  "source_hash": "1fc0e1f16d6281b10ac6313ec3e13021aa7adc3600c04143082198c87b423d30"
 }
