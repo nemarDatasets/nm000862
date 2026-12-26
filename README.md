@@ -19,6 +19,13 @@ There are 2 recordings and no session directories. The label `task-emotion` indi
 
 The EEG events table contains 300 stimuli, 75 per condition. Strah means fear, Nevtralno neutral, Gnus disgust and Veselje joy. Do not transfer their onsets to the fNIRS segment. The NeuralReport derivative covers EEG metadata and timing.
 
+## Files
+
+* `sub-932/eeg/`: one BrainVision recording (`.vhdr`, `.vmrk`, `.eeg`) with its sidecar, channels table and events table.
+* `sub-932/nirs/`: one SNIRF recording with its sidecar, channels table, optodes table and coordinate system file.
+* `code/`: conversion scripts and the review records of earlier versions.
+* `derivatives/neuralreport/`: the EEG quality report.
+
 ## Ethics
 
 Teja Štrempfel's [2024 thesis](https://repozitorij.uni-lj.si/IzpisGradiva.php?id=160739), section 3.1, states:

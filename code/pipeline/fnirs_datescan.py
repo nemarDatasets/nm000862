@@ -4,8 +4,8 @@ with the dep1024b_datescrub patterns (dd Mon yyyy, Mon dd yyyy, yyyy-mm-dd, dd/m
 read EDF headers (patient, recording, startdate) and BrainVision .vmrk 'New Segment' timestamps. Matched values are NEVER printed:
 only file, pattern name and count.  Usage: dep1024d_datescan.py <tree> [--files listfile]
 Prints DATESCAN hits=<n> files=<m> edf_bad=<k> and exits 0.
-Allowlist (exact literal only, no pattern widening): the campaign directory name 'ieeg-nemar-20261005' (our packaging text in
-nm000516/nm000470 provenance lines; not a recording or personal date) is blanked before matching (dep1024d restart, 24 Oct)."""
+Allowlist (exact literal only, no pattern widening): the campaign directory name 'ieeg-nemar-20261005' (packaging text in
+provenance lines; not a recording or personal date) is blanked before matching (dep1024d restart, 24 Oct)."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, "<PATH_TO_DATA>")
