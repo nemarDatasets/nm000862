@@ -1087,8 +1087,8 @@ def commit(pid, stage, tree, base, message):
             raise SystemExit(f'hardlink check failed: {key}')
         linked += 1
     env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': 'NEMAR BIDS Converter',
-           'GIT_AUTHOR_EMAIL': 'converter@example.invalid', 'GIT_COMMITTER_NAME': 'NEMAR BIDS Converter',
-           'GIT_COMMITTER_EMAIL': 'converter@example.invalid'}
+           'GIT_AUTHOR_EMAIL': 'noreply@example.org', 'GIT_COMMITTER_NAME': 'NEMAR BIDS Converter',
+           'GIT_COMMITTER_EMAIL': 'noreply@example.org'}
     if os.path.exists(env['GIT_INDEX_FILE']):
         os.remove(env['GIT_INDEX_FILE'])
     git(tree, 'read-tree', base, env=env)
