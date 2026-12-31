@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000862-blue)](https://doi.org/10.82901/nemar.nm000862)
+
 # Emotion Experiment_fNIRS and EEG data Preprocessing
 
 This BIDS release contains the paired EEG and fNIRS subset of a passive image-viewing study. Only 1 participant among the 51 EEG participants has both modalities in the source release. The 50 EEG-only participants, FieldTrip analysis files, cap file and original project files are omitted. The source includes MATLAB preprocessing scripts. This conversion uses the continuous EEGLAB and OxySoft inputs, without applying those analysis scripts.
