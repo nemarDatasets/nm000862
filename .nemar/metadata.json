@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Emotion Experiment_fNIRS and EEG data Preprocessing",
-  "description": "A BIDS conversion of the paired EEG and fNIRS subset of a passive image-viewing emotion study. It includes one participant with a 32-channel EEG recording and a short 16-channel continuous-wave fNIRS segment, recorded while viewing fear, disgust, joy and neutral images. The data derive from a figshare deposit accompanying a University of Ljubljana thesis.",
-  "methods_description": "EEG was recorded with a g.tec g.Nautilus RESEARCH system (32 channels, 500 Hz, A2 reference, AFz ground, 0.1 Hz high-pass and 48-52 Hz notch) and exported to BrainVision format. fNIRS was recorded with an Artinis OctaMon+ (16 continuous-wave channels, two wavelengths, 50 Hz) and stored in SNIRF. Participants passively viewed 300 emotional and neutral images, 75 per condition.",
+  "description": "A paired EEG and fNIRS recording from a single participant in a passive image-viewing study with emotional and neutral images (fear, neutral, disgust, joy). EEG was recorded with 32 channels at 500 Hz and fNIRS with 16 continuous-wave channels at 50 Hz. The data are converted to BIDS from a figshare release. The fNIRS recording is a short segment with no verified timing offset relative to the EEG.",
+  "methods_description": "EEG was acquired with a g.tec g.Nautilus RESEARCH system (32 channels, 500 Hz, A2 reference, AFz ground, 0.1 Hz high-pass and 48-52 Hz notch filters) and exported in BrainVision format. fNIRS was acquired with an Artinis OctaMon+ (16 continuous-wave channels, two wavelengths, 50 Hz) and stored in SNIRF format. Participants passively viewed 300 images, 75 per emotion condition.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,13 +17,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "emotion"
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
       "term": "passive image viewing"
     },
     {
-      "term": "multimodal"
+      "term": "multimodal neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -66,5 +69,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1fc0e1f16d6281b10ac6313ec3e13021aa7adc3600c04143082198c87b423d30"
+  "source_hash": "e669f5a0aeee31d07045731a4bafdc2414184eaba5e00427d4382f41368f8904"
 }
