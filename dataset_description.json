@@ -32,9 +32,9 @@
     }
   ],
   "HowToAcknowledge": "Please cite Teja Strempfel, Emotion Experiment_fNIRS and EEG data Preprocessing, figshare version 1, https://doi.org/10.6084/m9.figshare.30455372.v1.",
-  "Version": "1.0.20",
+  "Version": "1.0.21",
   "EthicsApprovals": [
-    "Komisija za etiko Pedagoške fakultete Univerze v Ljubljani (KEPeF) je 12.4.2023 potrdila etično ustreznost raziskave."
+    "Komisija za etiko Pedago\u0161ke fakultete Univerze v Ljubljani (KEPeF) je 12.4.2023 potrdila eti\u010dno ustreznost raziskave."
   ],
   "DatasetVersion": "1.0.20"
 }
